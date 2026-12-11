@@ -18,6 +18,14 @@
 
     <properties>
         <mainClass>info.gianlucacosta.knapscal.app.App</mainClass>
+
+        <artifactInfoDirectory>info/gianlucacosta/knapscal</artifactInfoDirectory>
+
+        <appName>KnapScal</appName>
+        <copyrightYears>2015-2026</copyrightYears>
+        <copyrightHolder>Gianluca Costa</copyrightHolder>
+        <license>MIT</license>
+        <website>https://github.com/giancosta86/knapscal</website>
     </properties>
 
     <dependencies>

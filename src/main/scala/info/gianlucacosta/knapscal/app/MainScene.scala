@@ -3,9 +3,7 @@ package info.gianlucacosta.knapscal.app
 import javafx.fxml.FXMLLoader
 import javafx.scene.Scene
 import javafx.scene.layout.BorderPane
-
-import info.gianlucacosta.helios.apps.AppInfo
-
+import info.gianlucacosta.helios.fx.app.AppInfo
 import scalafx.application.Platform
 
 

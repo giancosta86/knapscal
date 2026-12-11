@@ -1,16 +1,14 @@
 package info.gianlucacosta.knapscal.app
 
+import info.gianlucacosta.helios.fx.app.AppInfo
 import javafx.event.ActionEvent
 import javafx.fxml.FXML
 import javafx.scene.control.{TextArea, TextField}
-
-import info.gianlucacosta.helios.apps.AppInfo
 import info.gianlucacosta.helios.fx.dialogs.about.AboutBox
 import info.gianlucacosta.knapscal.app.branchbound.strategies.{DantzigStrategy, MartelloTothStrategy, OptimizedDantzigStrategy}
 import info.gianlucacosta.knapscal.knapsack.dynamic.full.DynamicProgrammingSolver
 import info.gianlucacosta.knapscal.knapsack.dynamic.optimized.OptimizedDynamicProgrammingSolver
 import info.gianlucacosta.knapscal.knapsack.{ItemsFormatter, ItemsParser, Problem}
-
 import scalafx.scene.control.Alert.AlertType
 import scalafx.scene.control.{Alert, ChoiceDialog}
 

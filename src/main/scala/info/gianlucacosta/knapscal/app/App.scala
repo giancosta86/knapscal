@@ -1,18 +1,14 @@
 package info.gianlucacosta.knapscal.app
 
+import info.gianlucacosta.helios.fx.app.{AppBase, AppInfo, AppMain, SplashStage}
 import javafx.stage.Stage
-
-import info.gianlucacosta.helios.apps.{AppInfo, AuroraAppInfo}
-import info.gianlucacosta.helios.fx.application.{AppBase, AppMain, SplashStage}
-import info.gianlucacosta.knapscal.ArtifactInfo
-import info.gianlucacosta.knapscal.icons.MainIcon
-
+import info.gianlucacosta.knapscal.AppInfo
 import scalafx.application.Platform
 
 
 object App extends AppMain[App](classOf[App])
 
-class App extends AppBase(AuroraAppInfo(ArtifactInfo, MainIcon)) {
+class App extends AppBase(AppInfo) {
   override def startup(appInfo: AppInfo, splashStage: SplashStage, primaryStage: Stage): Unit = {
     val mainScene = new MainScene(appInfo)
 
