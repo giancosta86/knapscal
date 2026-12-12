@@ -1,6 +1,6 @@
 package info.gianlucacosta.knapscal.app.branchbound.rendering
 
-import info.gianlucacosta.eighthbridge.core.Graph
+import info.gianlucacosta.eighthbridge.core.{DirectedGraph, Graph}
 import info.gianlucacosta.knapscal.knapsack.branchbound.Node
 
 
@@ -10,7 +10,7 @@ object KnapScalGraph {
       new KnapScalVertex(rootNode)
 
     val rootGraph =
-      Graph.createDirected()
+      new DirectedGraph[KnapScalVertex, KnapScalArc]
         .addVertex(rootVertex)
 
     createSubGraph(
