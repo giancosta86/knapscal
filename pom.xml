@@ -37,7 +37,7 @@
 
         <dependency>
             <groupId>info.gianlucacosta.eighthbridge</groupId>
-            <artifactId>eighthbridge</artifactId>
+            <artifactId>eighth-bridge-fx</artifactId>
             <version>9.0.0-SNAPSHOT</version>
         </dependency>
     </dependencies>

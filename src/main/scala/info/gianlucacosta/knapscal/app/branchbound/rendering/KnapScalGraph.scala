@@ -1,6 +1,6 @@
 package info.gianlucacosta.knapscal.app.branchbound.rendering
 
-import info.gianlucacosta.eighthbridge.core.{DirectedGraph, Graph}
+import info.gianlucacosta.eighthbridge.{DirectedGraph, Graph}
 import info.gianlucacosta.knapscal.knapsack.branchbound.Node
 
 
